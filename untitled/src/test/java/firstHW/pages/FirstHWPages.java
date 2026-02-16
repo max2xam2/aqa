@@ -44,7 +44,7 @@ public class FirstHWPages {
   }
 
   public static void main(String[] args) {
-    WebDriver driver = new ChromeDriver(); // Не забудь WebDriverManager.chromedriver().setup();
+    WebDriver driver = new ChromeDriver();
     driver.get("https://demoqa.com/automation-practice-form");
 
     FirstHWPages page = new FirstHWPages(driver);
